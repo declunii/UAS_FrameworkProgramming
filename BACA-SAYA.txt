@@ -1,0 +1,18 @@
+PORTAL INFORMASI WISATA SULAWESI UTARA (WisataSulut)
+Laravel 12 | PHP 8.2+ | MySQL | Node.js 
+
+Cara menjalankan:
+1. Nyalakan MySQL (XAMPP/Laragon), buat database: wisata_sulut
+2. Import file wisata_sulut.sql ke database tersebut
+3. Buka terminal di folder ini, jalankan:
+   composer install
+   copy .env.example .env      (lewati jika .env sudah ada)
+   php artisan key:generate    (lewati jika .env sudah ada)
+   php artisan storage:link
+   php artisan serve
+4. Buka http://127.0.0.1:8000
+   Admin: http://127.0.0.1:8000/login
+   Email: admin@wisata.test   Kata sandi: password
+
+Database: wisata_sulut, user root tanpa kata sandi (ubah di .env jika berbeda).
+Foto: dari Wikimedia Commons.
