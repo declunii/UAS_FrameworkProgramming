@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@plugin "flyonui";
+@import "../../node_modules/flyonui/variants.css";
+
+@source "../views";
+@source "../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php";
+
+:root, [data-theme="light"] {
+    --color-primary: #dc2626;
+    --color-primary-content: #ffffff;
+}
+
+[x-cloak] { display: none !important; }
